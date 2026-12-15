@@ -1,0 +1,18 @@
+domain: tiny-programming-languages
+glossary:
+  entity: a programming language
+  tool_name: the messy value to standardize
+  category: context field; "language" means the row is about a language
+cleaning:
+  case: upper
+  replace: {"&": " AND "}
+  remove_patterns: ['\b\d+(\.\d+)*\b']   # version numbers
+  noise_terms: [programming language, lang]
+  strip_punctuation: true
+  keep_chars: "+#"
+generic_terms: [language, programming, code, script]
+attributes:
+  paradigm:
+    description: main paradigm
+    allowed: [multi, functional, object-oriented, procedural]
+output_template: "{standard_name}[ ({attr.paradigm})]"

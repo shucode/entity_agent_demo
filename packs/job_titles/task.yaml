@@ -1,0 +1,11 @@
+# Synthetic job-title pack: invented titles with planted traps (see generate.py). Second domain for the SAME engine.
+name: job_titles
+input_path: data/input.csv
+id_column: id
+value_column: job_title
+context_columns: [department]
+weight_column: headcount
+labels_path: labels.csv
+label_column: expected_standard_name
+output_table: job_titles_standardized
+cluster_similarity: 85

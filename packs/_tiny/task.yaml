@@ -1,0 +1,12 @@
+# Tiny hand-made pack: proves the engine runs end to end. Neutral domain on purpose
+# (not events, not job titles) so it doesn't hide domain assumptions.
+name: tiny
+input_path: data/input.csv
+id_column: id
+value_column: tool_name
+context_columns: [category]
+weight_column: n_mentions
+labels_path: labels.csv
+label_column: expected_standard_name
+output_table: tiny_standardized
+cluster_similarity: 80

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entity-agent"
+version = "0.1.0"
+description = "Portable agent system for entity standardization: raw table in -> standardized entity table out."
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0",
+    "langchain-core>=1.0",
+    "pydantic>=2.7",
+    "rapidfuzz>=3.0",
+    "pandas>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# Local trace viewer (Phoenix on localhost:6006) + LangChain -> OpenTelemetry instrumentation
+trace = ["arize-phoenix>=23", "arize-phoenix-otel", "openinference-instrumentation-langchain"]
+
+[project.scripts]
+entity-agent = "entity_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

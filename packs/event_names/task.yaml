@@ -1,0 +1,11 @@
+# Synthetic event-name pack: fictional series with planted traps (see generate.py).
+name: event_names
+input_path: data/input.csv
+id_column: id
+value_column: event_name
+context_columns: [program, partner]
+weight_column: spend
+labels_path: labels.csv
+label_column: expected_standard_name
+output_table: event_names_standardized
+cluster_similarity: 85
