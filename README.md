@@ -1,7 +1,7 @@
 # entity-agent
 
 Raw table in → standardized entity table out. Generic engine + per-domain pack (plain files) + versioned registry.
-Demo deck: `docs/deck/entity-agent-demo.pptx` (rebuild with `python docs/deck/build_deck.py`, needs python-pptx).
+Engineering architecture: `docs/ARCHITECTURE_ENGINEERING.md`. Demo deck: `docs/deck/entity-agent-demo.pptx` (PDF alongside) (rebuild with `python docs/deck/build_deck.py`, needs python-pptx).
 
 This is a demo copy: it runs fully offline with a stub LLM. To use a real model, return a LangChain chat model
 (with tool calling) from `make_live_llm()` in `src/entity_agent/llm.py` and pass `--llm live`.
