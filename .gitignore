@@ -6,7 +6,5 @@ __pycache__/
 # run outputs (registry versions, review packets, output tables) -- regenerated from packs
 work/
 
-# rendered deck copies
-docs/deck/*.pdf
 # Claude Code project brief -- local only
 CLAUDE.md
